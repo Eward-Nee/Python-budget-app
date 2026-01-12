@@ -1,0 +1,44 @@
+*************Food*************
+Initial deposit        1000.00
+Groceries              -150.00
+Dining out              -75.50
+Transfer to Clothing   -200.00
+Total: 574.5
+***********Clothing***********
+Initial deposit         500.00
+New shirt               -50.00
+Transfer from Food      200.00
+Total: 650
+********Entertainment*********
+Initial deposit         300.00
+Movie tickets          -100.00
+Total: 200
+Percentage spent by category
+100|          
+ 90|          
+ 80|          
+ 70| o        
+ 60| o        
+ 50| o        
+ 40| o        
+ 30| o        
+ 20| o        
+ 10| o     o  
+  0| o  o  o  
+    ----------
+     F  C  E  
+     o  l  n  
+     o  o  t  
+     d  t  e  
+        h  r  
+        i  t  
+        n  a  
+        g  i  
+           n  
+           m  
+           e  
+           n  
+           t  
+Food balance: 574.5
+Clothing balance: 650
+Entertainment balance: 200
